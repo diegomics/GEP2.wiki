@@ -1,3 +1,7 @@
 ## GEP2 wiki
 
-- [About GEP2](https://github.com/diegomics/GEP2/wiki/About-GEP2)
+- [Example of simple QC](https://github.com/diegomics/GEP2/wiki)
+
+- [Example of end-to-end assembly pipeline facilitated by GEP2](https://github.com/diegomics/GEP2/wiki)
+
+- [Example QC with EAR generation](https://github.com/diegomics/GEP2/wiki)
