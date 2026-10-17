@@ -10,7 +10,7 @@ The reads were already on ENA, so we can use GEP2 to get the reads and do a quic
 | Rosalia alpina |        |      |           | hifi      | ERR16037030, ERR16037031 |
 | Rosalia alpina |        |      |           | hic       | ERR16029358              | 
 
-- On the **control_panel.yaml** file, everything should be **off** except `READS_PROC: on` and `KMER_STATS: on`
+- On the **control_panel.yaml** file, everything should be **off** except the related to the **# Read processing** and *# K-mer analysis* sections
 
 - Run GEP2 and check the results. 
 
