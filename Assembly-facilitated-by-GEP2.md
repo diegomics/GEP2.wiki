@@ -62,7 +62,7 @@ So the table should be updated with each combination of mode and assmebly type (
 ```bash
 cd GEP2
 source containers_vars
-apptainer exec -B {path/to/data}:{path/to/data} $HIC_CONTAINER workflow/scripts/get_files_for_yahs.sh -h
+apptainer exec -B {path/to/data}:{path/to/data} $HIC_CONTAINER bash workflow/scripts/get_files_for_yahs.sh -h
 ```
 The actual command is something like (this is only for hap1, you need to run the same for hap2):
 ```
